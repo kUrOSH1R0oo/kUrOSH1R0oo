@@ -42,8 +42,8 @@ I’m a quiet coder who thrives in solitude, but mention exploits, shellcode, or
 ## 🌐 Connect with Me
 
 <div align="center">
-  <a href="https://kur0sh1r0.gitbook.io/ctf-writeups">
-    <img src="https://img.shields.io/badge/-GitBook-7B36ED?style=for-the-badge&logo=gitbook" />
+  <a href="https://kur0sh1r0.tech">
+    <img src="https://img.shields.io/badge/Website-kur0sh1r0.tech-050807?style=for-the-badge&logo=firefoxbrowser&logoColor=00FF88" />
   </a>
   <a href="https://medium.com/@kur0Sh1r0">
     <img src="https://img.shields.io/badge/-Medium-00AB6C?style=for-the-badge&logo=medium" />
