@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-Hey, I'm **Ivan**, aka **Kur0sh1ro**, a 2nd-year BSIT student at **Polytechnic University of the Philippines – Sta. Maria, Bulacan**. I’m a cybersecurity enthusiast who’s obsessed with understanding how systems work, how they break, and how to secure them. My world revolves around **CTFs**, **bug bounties**, and diving deep into the mechanics of **malware**—all for educational purposes, of course! 🖥️
+Hey, I'm **Ivan**, aka **Kur0sh1ro**, a 3rd-year BSIT student at **Polytechnic University of the Philippines – Sta. Maria, Bulacan**. I’m a cybersecurity enthusiast who’s obsessed with understanding how systems work, how they break, and how to secure them. My world revolves around **CTFs**, **bug bounties**, and diving deep into the mechanics of **malware**—all for educational purposes, of course! 🖥️
 
 I’m a quiet coder who thrives in solitude, but mention exploits, shellcode, or vulnerabilities, and I’ll light up like a terminal with *neon syntax highlighting*. I’m not a genius, but I’m relentless—learning from every failure and aiming to level up by 1% every day.
 
@@ -45,11 +45,8 @@ I’m a quiet coder who thrives in solitude, but mention exploits, shellcode, or
   <a href="https://kur0sh1r0.tech">
     <img src="https://img.shields.io/badge/Website-kur0sh1r0.tech-050807?style=for-the-badge&logo=firefoxbrowser&logoColor=00FF88" />
   </a>
-  <a href="https://medium.com/@kur0Sh1r0">
-    <img src="https://img.shields.io/badge/-Medium-00AB6C?style=for-the-badge&logo=medium" />
-  </a>
-  <a href="https://play.picoctf.org/users/kur0f1n3st">
-    <img src="https://img.shields.io/badge/-picoCTF-FF4D4D?style=for-the-badge&logo=picoctf" />
+  <a href="https://app.hackthebox.com/public/users/1698622">
+    <img src="https://img.shields.io/badge/Hack_The_Box-050807?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
   </a>
   <a href="https://tryhackme.com/p/A1S.Kur0Sh1r0">
     <img src="https://img.shields.io/badge/-TryHackMe-00C4B4?style=for-the-badge&logo=tryhackme" />
